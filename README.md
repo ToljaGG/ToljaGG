@@ -14,7 +14,7 @@
     <td align="center"><img src="./icons/frontend/redux.svg" width="48" height="48" alt="Redux" /><br>Redux</td>
     <td align="center"><img src="./icons/frontend/vite.svg" width="48" height="48" alt="Vite" /><br>Vite</td>
     <td align="center"><img src="./icons/frontend/jest.svg" width="48" height="48" alt="Jest" /><br>Jest</td>
-    <td align="center"><img src="./icons/frontend/playwright.svg" width="48" height="48" alt="Playwright" /><br>Playwright</td>
+    <!--<td align="center"><img src="./icons/frontend/playwright.svg" width="48" height="48" alt="Playwright" /><br>Playwright</td>-->
   </tr>
 </table>
 
